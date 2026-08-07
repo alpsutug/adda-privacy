@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adda — Gizlilik Politikası</title>
+<style>
+  :root {
+    --bg-top: #1a0a2e;
+    --bg-bottom: #0a081c;
+    --card: rgba(255,255,255,0.04);
+    --border: rgba(255,255,255,0.10);
+    --text: #eae7f5;
+    --muted: #a79fc2;
+    --pink: #ff3d94;
+    --purple: #a855f7;
+    --cyan: #38d6ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    color: var(--text);
+    background: linear-gradient(160deg, var(--bg-top), var(--bg-bottom));
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  .logo {
+    font-size: 40px;
+    font-weight: 800;
+    background: linear-gradient(90deg, var(--pink), var(--purple) 50%, var(--cyan));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    letter-spacing: 0.5px;
+  }
+  header p {
+    color: var(--muted);
+    margin-top: 8px;
+    font-size: 14px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px 28px;
+    margin-bottom: 20px;
+  }
+  h2 {
+    font-size: 18px;
+    margin: 0 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  h2 .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: linear-gradient(90deg, var(--pink), var(--cyan));
+    flex-shrink: 0;
+  }
+  p, li { color: var(--text); font-size: 15px; }
+  ul { margin: 8px 0; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  .muted { color: var(--muted); }
+  a { color: var(--cyan); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+  }
+  .badge {
+    font-size: 12px;
+    padding: 5px 10px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    background: rgba(255,255,255,0.03);
+  }
+  .badge.no { color: #7de3a3; }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 40px;
+  }
+  .en-section {
+    margin-top: 56px;
+    padding-top: 32px;
+    border-top: 1px dashed var(--border);
+  }
+  .en-section h1 {
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 24px;
+    color: var(--text);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="logo">Adda</div>
+    <p>Gizlilik Politikası &middot; Son güncelleme: 7 Ağustos 2026</p>
+  </header>
+
+  <div class="card">
+    <h2><span class="dot"></span>Kısaca</h2>
+    <p>Adda; kelime zinciri, casus, vampir ve "beni tanı" gibi arkadaşlarla oynanan parti oyunlarını bir araya getiren bir mobil uygulamadır. Hesap oluşturmanızı istemeyiz, reklam göstermeyiz ve verilerinizi satmayız. Aşağıda ne topladığımızı ve nedenini açık şekilde anlatıyoruz.</p>
+    <div class="badge-row">
+      <span class="badge no">✕ Reklam SDK'sı yok</span>
+      <span class="badge no">✕ Analiz/izleme SDK'sı yok</span>
+      <span class="badge no">✕ Hesap / e-posta / telefon gerekmiyor</span>
+      <span class="badge no">✕ Konum, kamera, mikrofon, rehber erişimi yok</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot"></span>Hangi verileri işliyoruz</h2>
+    <p>Adda'nın online (arkadaşlarla gerçek zamanlı oynanan) modları, cihazlar arasında oyun durumunu senkronize edebilmek için aşağıdaki bilgileri geçici olarak işler:</p>
+    <ul>
+      <li><strong>Oyun içi takma ad:</strong> Bir odaya girerken kendiniz belirlediğiniz görünen isim. Gerçek adınızı girmenize gerek yoktur ve istemiyoruz da.</li>
+      <li><strong>Oda/oturum verisi:</strong> Oda kodu, seçtiğiniz renk, girdiğiniz kelimeler/cevaplar, verdiğiniz oylar ve oyunun anlık durumu (sıra kimde, hangi tur vb.).</li>
+      <li><strong>Zaman bilgisi:</strong> Odanın ne zaman oluşturulduğu, oyunun ne zaman başladığı gibi teknik zaman damgaları.</li>
+    </ul>
+    <p class="muted">Bu veriler yalnızca aynı odadaki oyuncular arasında oyunu senkronize etmek için kullanılır; kimlik doğrulama, reklam hedefleme veya profil oluşturma amacıyla kullanılmaz.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot"></span>Verileri nerede saklıyoruz</h2>
+    <p>Oturum verileri, altyapı sağlayıcımız olan <strong>Google Firebase (Realtime Database, Avrupa bölgesi sunucuları)</strong> üzerinde tutulur. Firebase, verileri yalnızca bizim adımıza barındıran bir alt işleyicidir; verilerinizi kendi amaçları için kullanmaz. Google'ın genel gizlilik uygulamaları için <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a>'na bakabilirsiniz.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot"></span>Veri saklama ve silme</h2>
+    <p>Oda verileri, oyun oturumunun doğal ömrüyle sınırlıdır ve kalıcı bir kullanıcı hesabıyla ilişkilendirilmez. Belirli bir odanın verisinin silinmesini talep etmek isterseniz aşağıdaki e-posta adresinden bize ulaşabilirsiniz; makul süre içinde ilgili kaydı sileriz.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot"></span>Çocukların gizliliği</h2>
+    <p>Adda, kişisel kimlik bilgisi toplamadığı ve hesap oluşturmayı gerektirmediği için genel kullanıcı kitlesine uygundur. Uygulama, yaşa özel reklam veya izleme içermez.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot"></span>Politika değişiklikleri</h2>
+    <p>Bu politikayı zaman zaman güncelleyebiliriz. Önemli değişiklikler bu sayfada "son güncelleme" tarihiyle birlikte yayınlanır.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot"></span>İletişim</h2>
+    <p>Gizlilikle ilgili sorularınız veya veri silme talepleriniz için: <a href="mailto:alpsutug1999@gmail.com">alpsutug1999@gmail.com</a></p>
+  </div>
+
+  <div class="en-section">
+    <h1>Privacy Policy (English summary)</h1>
+    <div class="card">
+      <p>Adda is a mobile party-game app (word chain, spy, vampire, "know me"). We do not require an account, do not show ads, and do not use analytics or tracking SDKs.</p>
+      <p>When you play an online mode, we temporarily process: the in-game nickname you choose, room/session data (room code, chosen color, submitted words/answers, votes, game state), and timestamps — stored in Google Firebase Realtime Database (EU region) solely to sync gameplay between players in the same room. This data is not linked to a persistent account and is not used for advertising or profiling.</p>
+      <p>To request deletion of a specific room's data, or for any privacy questions, contact: <a href="mailto:alpsutug1999@gmail.com">alpsutug1999@gmail.com</a></p>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2026 Adda. Tüm hakları saklıdır.
+  </footer>
+
+</div>
+</body>
+</html>
