@@ -89,6 +89,7 @@
     background: rgba(255,255,255,0.03);
   }
   .badge.no { color: #7de3a3; }
+  .badge.yes { color: #ffb347; }
   footer {
     text-align: center;
     color: var(--muted);
@@ -113,17 +114,18 @@
 
   <header>
     <div class="logo">Adda</div>
-    <p>Gizlilik Politikası &middot; Son güncelleme: 7 Ağustos 2026</p>
+    <p>Gizlilik Politikası &middot; Son güncelleme: 19 Aralık 2026</p>
   </header>
 
   <div class="card">
     <h2><span class="dot"></span>Kısaca</h2>
-    <p>Adda; kelime zinciri, casus, vampir ve "beni tanı" gibi arkadaşlarla oynanan parti oyunlarını bir araya getiren bir mobil uygulamadır. Hesap oluşturmanızı istemeyiz, reklam göstermeyiz ve verilerinizi satmayız. Aşağıda ne topladığımızı ve nedenini açık şekilde anlatıyoruz.</p>
+    <p>Adda; kelime zinciri, casus, vampir, "beni tanı" ve "ters ses" gibi arkadaşlarla oynanan parti oyunlarını bir araya getiren bir mobil uygulamadır. Hesap oluşturmanızı istemeyiz ve verilerinizi satmayız. Aşağıda ne topladığımızı ve nedenini açık şekilde anlatıyoruz.</p>
     <div class="badge-row">
-      <span class="badge no">✕ Reklam SDK'sı yok</span>
       <span class="badge no">✕ Analiz/izleme SDK'sı yok</span>
       <span class="badge no">✕ Hesap / e-posta / telefon gerekmiyor</span>
-      <span class="badge no">✕ Konum, kamera, mikrofon, rehber erişimi yok</span>
+      <span class="badge no">✕ Konum veya kamera erişimi yok</span>
+      <span class="badge yes">⚠ Android'de reklam (Google AdMob) var, iOS'ta yok</span>
+      <span class="badge yes">⚠ "Ters Ses" modunda kısa mikrofon kaydı kullanılır</span>
     </div>
   </div>
 
@@ -139,13 +141,30 @@
   </div>
 
   <div class="card">
+    <h2><span class="dot"></span>Mikrofon ve ses kaydı ("Ters Ses" modu)</h2>
+    <p>"Ters Ses" oyun modunda, kısa bir kelime/cümle söyleyip bunu kaydedersiniz. Bu ses kaydı:</p>
+    <ul>
+      <li>Önce cihazınızda geçici bir dosya olarak oluşturulur,</li>
+      <li>Çevrimiçi modda, yalnızca aynı oyun odasındaki diğer oyuncuya iletilmek üzere Google Firebase Realtime Database üzerinden geçici olarak aktarılır,</li>
+      <li>Tur bittiğinde veya odadan çıkıldığında cihazınızdan ve sunucudan silinir.</li>
+    </ul>
+    <p class="muted">Ses kayıtları kalıcı olarak saklanmaz, analiz edilmez, reklam amacıyla kullanılmaz ve üçüncü taraflarla paylaşılmaz. Mikrofon izni yalnızca bu oyun modunu kullanırken, o anlık kayıt için istenir.</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot"></span>Reklamlar</h2>
+    <p>Uygulamanın <strong>Android</strong> sürümünde Google AdMob aracılığıyla banner ve geçiş (interstitial) reklamları gösterilebilir. AdMob, reklam sunumu için cihaz reklam kimliği gibi sınırlı verileri Google'ın kendi gizlilik politikası kapsamında işleyebilir: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a>.</p>
+    <p class="muted"><strong>iOS sürümünde şu an reklam gösterilmemektedir.</strong></p>
+  </div>
+
+  <div class="card">
     <h2><span class="dot"></span>Verileri nerede saklıyoruz</h2>
-    <p>Oturum verileri, altyapı sağlayıcımız olan <strong>Google Firebase (Realtime Database, Avrupa bölgesi sunucuları)</strong> üzerinde tutulur. Firebase, verileri yalnızca bizim adımıza barındıran bir alt işleyicidir; verilerinizi kendi amaçları için kullanmaz. Google'ın genel gizlilik uygulamaları için <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a>'na bakabilirsiniz.</p>
+    <p>Oturum verileri ve geçici ses kayıtları, altyapı sağlayıcımız olan <strong>Google Firebase (Realtime Database)</strong> üzerinde tutulur. Firebase, verileri yalnızca bizim adımıza barındıran bir alt işleyicidir; verilerinizi kendi amaçları için kullanmaz. Google'ın genel gizlilik uygulamaları için <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a>'na bakabilirsiniz.</p>
   </div>
 
   <div class="card">
     <h2><span class="dot"></span>Veri saklama ve silme</h2>
-    <p>Oda verileri, oyun oturumunun doğal ömrüyle sınırlıdır ve kalıcı bir kullanıcı hesabıyla ilişkilendirilmez. Belirli bir odanın verisinin silinmesini talep etmek isterseniz aşağıdaki e-posta adresinden bize ulaşabilirsiniz; makul süre içinde ilgili kaydı sileriz.</p>
+    <p>Oda verileri ve ses kayıtları, oyun oturumunun doğal ömrüyle sınırlıdır ve kalıcı bir kullanıcı hesabıyla ilişkilendirilmez. Belirli bir odanın verisinin silinmesini talep etmek isterseniz aşağıdaki e-posta adresinden bize ulaşabilirsiniz; makul süre içinde ilgili kaydı sileriz.</p>
   </div>
 
   <div class="card">
@@ -166,8 +185,10 @@
   <div class="en-section">
     <h1>Privacy Policy (English summary)</h1>
     <div class="card">
-      <p>Adda is a mobile party-game app (word chain, spy, vampire, "know me"). We do not require an account, do not show ads, and do not use analytics or tracking SDKs.</p>
-      <p>When you play an online mode, we temporarily process: the in-game nickname you choose, room/session data (room code, chosen color, submitted words/answers, votes, game state), and timestamps — stored in Google Firebase Realtime Database (EU region) solely to sync gameplay between players in the same room. This data is not linked to a persistent account and is not used for advertising or profiling.</p>
+      <p>Adda is a mobile party-game app (word chain, spy, vampire, "know me", "reverse sound"). We do not require an account and we do not use analytics or tracking SDKs.</p>
+      <p>When you play an online mode, we temporarily process: the in-game nickname you choose, room/session data (room code, chosen color, submitted words/answers, votes, game state), and timestamps — stored in Google Firebase Realtime Database solely to sync gameplay between players in the same room. This data is not linked to a persistent account and is not used for advertising or profiling.</p>
+      <p>In the "Reverse Sound" game mode, you record a short audio clip. It is first created as a temporary file on your device, is temporarily transferred via Google Firebase Realtime Database only to the other player in the same game room, and is deleted from your device and the server once the round ends or you leave the room. Recordings are never stored permanently, analyzed, used for advertising, or shared with third parties.</p>
+      <p>The Android version may show banner/interstitial ads via Google AdMob, which may process a device advertising identifier under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a>. The iOS version does not currently show ads.</p>
       <p>To request deletion of a specific room's data, or for any privacy questions, contact: <a href="mailto:alpsutug1999@gmail.com">alpsutug1999@gmail.com</a></p>
     </div>
   </div>
